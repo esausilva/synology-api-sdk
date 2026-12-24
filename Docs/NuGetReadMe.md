@@ -10,6 +10,8 @@ There is no official Photos API documentation; what I have implemented in this S
 
 ## Installation
 
+The NuGet package targets .NET 10 and .NET 11.
+
 You will need to have the following in your `appsettings.json` file.
 
 ```json

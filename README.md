@@ -49,6 +49,8 @@ There is no official Photos API documentation; what I have implemented in this S
 
 ## Installation
 
+The NuGet package targets .NET 10 and .NET 11.
+
 You will need to have the following in your `appsettings.json` file.
 
 ```json
@@ -142,6 +144,8 @@ var apiInfoRequest = new ApiInfoRequest(
 ```
 
 ## Contributing
+
+Use the .NET 11 SDK to build the solution and run the consumer sample. Install the .NET 10 runtime to run the full test suite.
 
 Follow the naming conventions for Synology API Request and Response classes.
 

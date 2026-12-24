@@ -1,9 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <OutputType>Exe</OutputType>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <UserSecretsId>c67017dd-f3fc-4d7f-ba37-ee879177c131</UserSecretsId>
     </PropertyGroup>
 
     <ItemGroup>
@@ -12,7 +14,7 @@
 
     <ItemGroup>
       <PackageReference Include="NSubstitute" Version="6.2.0" />
-      <PackageReference Include="TUnit" Version="1.72.16" />
+      <PackageReference Include="TUnit" Version="1.95.10" />
     </ItemGroup>
 
     <ItemGroup>

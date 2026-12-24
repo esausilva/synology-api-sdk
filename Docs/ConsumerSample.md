@@ -1,5 +1,7 @@
 # ConsumerSample
 
+The sample requires the .NET 11 SDK.
+
 `src/Synology.Api.Sdk.ConsumerSample/` is a console app that exercises the SDK against a real Synology NAS. It demonstrates the full API workflow: query API info, login, perform operations (FileStation search, Foto album browsing, FotoTeam downloads), then logout.
 
 **Configuration**: Requires `appsettings.json` with `UriBase` (ServerIpOrHostname, Port) and `User` (Account, Password) sections. Credentials should be stored via .NET User Secrets (`dotnet user-secrets set "User:Account" "value"` etc.) — the app loads secrets from the assembly's UserSecretsId.
